@@ -1,6 +1,8 @@
 # Maintainer Notes
 
-BadUSB-GPT is currently maintained as an owner-controlled project by `ooovenenoso`.
+`ooovenenoso` is the sole maintainer and approves all changes and experiment confirmations.
+
+Only GPT models hosted directly by OpenAI are in scope. Do not add alternate providers, proxies or fallback models. The standalone report demo must stay offline and use synthetic data only.
 
 ## Payload style
 

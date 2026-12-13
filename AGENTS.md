@@ -1,6 +1,6 @@
 # Repository Instructions
 
-This repository contains USB Rubber Ducky payloads that interact with GPT-based services for authorized defensive assessment workflows.
+This repository contains USB Rubber Ducky payloads that use only GPT models hosted directly by OpenAI for authorized defensive assessment workflows.
 
 Two top-level folders store experiments:
 

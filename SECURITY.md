@@ -10,7 +10,8 @@ Payloads may collect basic Windows inventory and send it to OpenAI for report ge
 
 - confirm the target system is in scope;
 - review what the payload collects;
-- confirm external AI processing is allowed by your policy;
+- confirm your policy permits sharing the specific inventory fields with OpenAI for GPT analysis;
+- do not redirect data or credentials to a third-party endpoint;
 - avoid committing generated reports if they contain private host details.
 
 ## API keys

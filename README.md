@@ -6,13 +6,22 @@ BadUSB-GPT contains USB Rubber Ducky payload experiments that generate an AI-ass
 
 > **Ethical-use only:** run these payloads only on systems you own or where you have explicit written permission. The project is intended for lab work, security education, and authorized defensive assessments.
 
+## Explore a sample report
+
+Download [the standalone demo](docs/index.html) with **Download raw file** and open it in your browser. Compare two fictional reviews, filter findings and export the sample as JSON or print it to PDF. No USB device, API key, network connection or installation is needed. The demo uses fixed examples, not live GPT output or data from your computer.
+
+## Project scope
+
+**OpenAI is the only supported AI provider.** Live reports use GPT models served directly by OpenAI. There is no local inference, third-party gateway or fallback provider. The demo is separate from the live report format.
+
+**Sole maintainer:** `ooovenenoso`. Only the project owner approves changes and confirms experiments.
+
 ## Current build
 
 - Restores the original plug-and-play style: API key, OpenAI base URL, and model are hardcoded directly in each payload.
 - Keeps the committed API key as the safe placeholder `PASTE_OPENAI_API_KEY_HERE`; replace it privately before authorized lab use.
-- Uses the hardcoded OpenAI-compatible base URL `https://api.openai.com/v1`.
+- Uses the official OpenAI API at `https://api.openai.com/v1`.
 - Keeps safer report generation: AI output and inventory are HTML-escaped before being written to disk.
-- Maintained as an owner-controlled project by `ooovenenoso`.
 
 ## Payloads
 
